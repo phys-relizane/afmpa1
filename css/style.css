@@ -192,7 +192,7 @@ section {
 }
 
 .poster-preview {
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 1792 / 2534;
     overflow: hidden;
     border-radius: 8px;
     border: 1px solid #e6edf5;
